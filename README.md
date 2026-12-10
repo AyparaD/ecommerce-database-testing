@@ -30,7 +30,7 @@ The database is named `ecommerce_db` and contains five main tables:
 
 The database relationships are illustrated below:
 
-![E-commerce ERD](diagrams/ecommerce-erd.png)
+![E-commerce ERD](diagrams/ecommerce-erd-1.png)
 
 ## Testing Scope
 
